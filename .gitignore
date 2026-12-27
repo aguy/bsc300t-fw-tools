@@ -1,0 +1,25 @@
+# Proprietary firmware packages and extracted binaries (never commit)
+*.rsc
+*.bin
+*.apk
+
+# Generated font dumps and build outputs
+fonts/
+fonts_*/
+extracted/
+out/
+dist/
+build/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
